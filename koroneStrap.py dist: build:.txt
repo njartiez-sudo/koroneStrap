@@ -1,0 +1,3 @@
+pip3 install pyinstaller colorama
+pyinstaller --onefile koroneStrap.py
+koroneStrap   ← your app
